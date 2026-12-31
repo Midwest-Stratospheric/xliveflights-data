@@ -4,7 +4,7 @@
 **Launch site:** Old Settlers Park RC field, Round Rock, Texas
 **APRS callsign:** KE9CFY-11
 **Payload:** Energy drink can
-**Mission page:** https://www.midwestsds.com/project-bloom-experimental.html
+**Mission page:** https://www.aerostratospheric.com/project-bloom-experimental.html
 
 Times below are given in America/Chicago (CT, UTC-6 / CST on this date) and in UTC, matching the source files.
 

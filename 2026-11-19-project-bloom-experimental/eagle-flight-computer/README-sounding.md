@@ -3,7 +3,7 @@
 Altitude against temperature and pressure from the onboard High Altitude Science Eagle flight computer
 (firmware 1.6, S2 temperature / pressure sensor), built from `pbe-eagle-flight-computer-2026-11-19-clean.csv`.
 Ascent and descent are labelled separately. The viewer page is
-https://www.midwestsds.com/soundings/2026-11-19-project-b-experimental.html
+https://www.aerostratospheric.com/soundings/2026-11-19-project-b-experimental.html
 
 | File | What it is |
 |---|---|

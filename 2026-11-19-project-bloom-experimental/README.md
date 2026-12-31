@@ -4,7 +4,7 @@ Open flight data from **Aerostratospheric** for the Project B. Experimental high
 
 The balloon was launched from the Old Settlers Park RC field in Round Rock, Texas, on 19 November 2026. The APRS callsign was **KE9CFY-11**. The payload was an energy drink can.
 
-Mission page: https://www.midwestsds.com/project-bloom-experimental.html
+Mission page: https://www.aerostratospheric.com/project-bloom-experimental.html
 
 This release is flight data. It is not a sponsorship, endorsement, or partnership statement.
 

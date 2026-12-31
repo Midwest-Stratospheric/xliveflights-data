@@ -17,9 +17,9 @@ earlier in this folder are unchanged.
 Peak altitude: 98,717 ft (30,089 m) from the Eagle flight computer GPS. The KE9CFY-11 tracker's highest
 packet was 98,325 ft and its lowest temperature -54 C; those are tracker readings.
 
-Data Hub: https://www.midwestsds.com/msds-data-hub.html#past-flights  
-Sounding viewer: https://www.midwestsds.com/soundings/2026-11-19-project-b-experimental.html  
-Flight page: https://www.midwestsds.com/project-bloom-experimental.html
+Data Hub: https://www.aerostratospheric.com/msds-data-hub.html#past-flights  
+Sounding viewer: https://www.aerostratospheric.com/soundings/2026-11-19-project-b-experimental.html  
+Flight page: https://www.aerostratospheric.com/project-bloom-experimental.html
 
 Not included: third-party listener records with contact details, scraped web pages, and internal scripts.
 
